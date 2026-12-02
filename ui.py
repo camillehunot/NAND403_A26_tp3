@@ -215,4 +215,4 @@ class RandomAnimationUI(QWidget):
 
      
     
-            
+# correction
